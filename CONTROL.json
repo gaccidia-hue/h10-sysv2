@@ -1,0 +1,11 @@
+{
+  "current_milestone": "M03",
+  "status": "LOCKED_PENDING_EXTERNAL_ENFORCEMENT",
+  "external_enforcement": "NOT_VERIFIED",
+  "required_checks": [
+    "BASELINE_INTEGRITY",
+    "SCOPE_INTEGRITY",
+    "INDEPENDENT_REVIEW"
+  ],
+  "next_action": "Owner verifies branch protection, independent identity and private validation before unlocking."
+}
