@@ -1,6 +1,6 @@
 {
   "milestone": "M03",
-  "status": "CANDIDATE_REVISED_NOT_ACCEPTED",
+  "status": "OWNER_AUTHORIZED_TO_PROCEED",
   "private_base_commit": "6dbf7cae523235f23a774f3ac40a83291c41ca72",
   "private_candidate_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
   "candidate_sha256": "020e765f1004ab083ed6446cc29b16ae2300ec0ee6e7a05ebe2089915cb8ddef",
@@ -15,12 +15,17 @@
   "property_reference_coverage": "10_OF_10_NOT_RUNTIME_VALIDATED",
   "conceptual_review": "AUTHOR_REVIEW_CORRECTED_NOT_INDEPENDENT",
   "trusted_gate": "FAIL_LOCKED_EXIT_1",
-  "independent_review": "NOT_RUN",
+  "independent_review": "DEFERRED_BY_OWNER_NOT_PASS",
   "implementation": "NOT_STARTED",
-  "next_action": "Independent conceptual reviewer must inspect exact private candidate and sources; protected main remains locked. No deployment.",
+  "next_action": "M04 specification prepared under owner authorization; protected main promotion still locked. No deployment.",
   "private_bundle_sha256": "e7399b9e8d3452273ea698078fc78b6073291fe8311b58af7f7c229a5a16d9bd",
   "fresh_checkout": "PASS",
   "original_sql_digest_matches": 7,
   "original_prompt_digest_matches": 7,
-  "validator_blob_sha": "685b34c7847be0defc7a4d52811f65695d33b260"
+  "validator_blob_sha": "685b34c7847be0defc7a4d52811f65695d33b260",
+  "owner_authorization": {
+    "source": "Explicit conversation instruction, 2026-12-02",
+    "scope": "Temporary suspension of independent conceptual review; permission to proceed with M04",
+    "independent_review": "DEFERRED_BY_OWNER_NOT_PASS"
+  }
 }
