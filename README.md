@@ -1,0 +1,2 @@
+# Development gate
+Public control plane only. Never upload private project files, source code, credentials, manifests containing sensitive paths, or operational records. The protected main branch records the authorized phase. The scope validator runs against private Git commits in an independently controlled environment. CI on this public repository verifies synthetic fixtures only; it cannot certify private candidates. Only the owner may approve phase transitions after reviewing actual private evidence. No production authorization is implied.
