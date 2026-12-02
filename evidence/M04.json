@@ -1,0 +1,18 @@
+{
+  "milestone": "M04",
+  "status": "SPECIFICATION_CANDIDATE_PREPARED",
+  "authority": "Owner authorized progression with independent conceptual review temporarily deferred",
+  "private_parent_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
+  "private_candidate_commit": "f4ee4dac8ba68da4ac18dff2254e83f3a65e902f",
+  "candidate_sha256": "3afc58b5e6fbaa6c6985c11e57d66f8b2d670edc0f70421bf248c048d3664564",
+  "private_bundle_sha256": "096f94b1aba0edfcf614e0684350127b4a3ce41b96d113d677041d035d977319",
+  "fresh_checkout": "PASS",
+  "baseline_integrity": "PASS_LOCAL_23_OF_23",
+  "scope_diff": "ONE_NEW_SPECIFICATION_DOCUMENT",
+  "validator_blob_sha": "685b34c7847be0defc7a4d52811f65695d33b260",
+  "runtime_tests": "NOT_RUN",
+  "trusted_gate": "FAIL_LOCKED_EXIT_1",
+  "formal_promotion": "NOT_DONE",
+  "implementation": "NOT_STARTED",
+  "next_action": "Review exact specification and resolve minimal interface/identity feasibility before M05. Protected main unchanged."
+}
