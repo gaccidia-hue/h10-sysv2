@@ -1,0 +1,19 @@
+name: Development gate
+on:
+  push:
+    branches: [main]
+  pull_request_target:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  gate-self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout trusted control-plane revision only
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event_name == 'pull_request_target' && github.event.pull_request.base.sha || github.sha }}
+          persist-credentials: false
+      - name: Test scope validator on synthetic fixtures
+        run: python3 gate/test_gate.py
