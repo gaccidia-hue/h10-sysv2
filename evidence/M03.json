@@ -2,8 +2,8 @@
   "milestone": "M03",
   "status": "CANDIDATE_REVISED_NOT_ACCEPTED",
   "private_base_commit": "6dbf7cae523235f23a774f3ac40a83291c41ca72",
-  "private_candidate_commit": "ef4d77bb8da8fd577b5d65f63da0a00be00a2f58",
-  "candidate_sha256": "e32d71a7a97935a5a839c7def4692eca5304f0a6877eb0d8b60bbaccce7c6880",
+  "private_candidate_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
+  "candidate_sha256": "020e765f1004ab083ed6446cc29b16ae2300ec0ee6e7a05ebe2089915cb8ddef",
   "baseline_integrity": "PASS_LOCAL_23_OF_23",
   "scope_diff": "ONE_DOCUMENT_ADDED_PROTECTED_FILES_UNCHANGED",
   "requirement_reference_coverage": {
@@ -14,8 +14,13 @@
   },
   "property_reference_coverage": "10_OF_10_NOT_RUNTIME_VALIDATED",
   "conceptual_review": "AUTHOR_REVIEW_CORRECTED_NOT_INDEPENDENT",
-  "trusted_gate": "FAIL_LOCKED",
+  "trusted_gate": "FAIL_LOCKED_EXIT_1",
   "independent_review": "NOT_RUN",
   "implementation": "NOT_STARTED",
-  "next_action": "Independent review of private candidate and reconciliation of the protected control-state lock. No promotion or deployment."
+  "next_action": "Independent conceptual reviewer must inspect exact private candidate and sources; protected main remains locked. No deployment.",
+  "private_bundle_sha256": "e7399b9e8d3452273ea698078fc78b6073291fe8311b58af7f7c229a5a16d9bd",
+  "fresh_checkout": "PASS",
+  "original_sql_digest_matches": 7,
+  "original_prompt_digest_matches": 7,
+  "validator_blob_sha": "685b34c7847be0defc7a4d52811f65695d33b260"
 }
