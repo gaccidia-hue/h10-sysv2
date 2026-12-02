@@ -1,6 +1,6 @@
 {
   "milestone": "M04",
-  "status": "SPECIFICATION_CANDIDATE_PREPARED",
+  "status": "SPECIFICATION_FEASIBILITY_CHECKED_NOT_ACCEPTED",
   "authority": "Owner authorized progression with independent conceptual review temporarily deferred",
   "private_parent_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
   "private_candidate_commit": "f4ee4dac8ba68da4ac18dff2254e83f3a65e902f",
@@ -14,5 +14,17 @@
   "trusted_gate": "FAIL_LOCKED_EXIT_1",
   "formal_promotion": "NOT_DONE",
   "implementation": "NOT_STARTED",
-  "next_action": "Review exact specification and resolve minimal interface/identity feasibility before M05. Protected main unchanged."
+  "next_action": "Freeze minimal interface/event discrimination and checkpoint counting; distinguish original isolated test access from production identity isolation. No promotion or deployment.",
+  "feasibility": {
+    "baseline": "PASS_23_OF_23",
+    "original_sql": "PASS_7_OF_7_LIVE_DIGEST_MATCH",
+    "private_scope": "ONE_SPEC_DOCUMENT_ADDED",
+    "original_recovery": "PASS_HISTORICAL_RECEIPTS_AND_REAL_READ_ONLY_FAULT",
+    "original_data_unchanged": true,
+    "runtime_identity_isolation": "FAIL_CURRENT_PRIVILEGED_CONNECTOR",
+    "event_format": "NOT_FINALIZED",
+    "original_predicate_accepts_extra_event_tag": true,
+    "example_auxiliary_id_matches_original_checkpoint_prefix": true,
+    "report_sha256": "23a2db5b7a86fa14c4a8366b69c585e1b010e71c978011bd70acc0efbce58ac7"
+  }
 }
