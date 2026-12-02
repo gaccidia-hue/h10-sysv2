@@ -1,0 +1,13 @@
+{
+  "milestone": "M03",
+  "status": "CANDIDATE_PREPARED_NOT_ACCEPTED",
+  "private_base_commit": "6dbf7cae523235f23a774f3ac40a83291c41ca72",
+  "private_candidate_commit": "2c396f6938472f678e52b5992a50f2bcfe54dfdc",
+  "candidate_sha256": "c8b6aa8fa9e431329007cc437bb35b0208478f1cf61d45bd216985b3b210457c",
+  "baseline_integrity": "PASS_LOCAL",
+  "scope_diff": "ONE_DOCUMENT_ADDED",
+  "trusted_gate": "FAIL_LOCKED",
+  "independent_review": "NOT_RUN",
+  "implementation": "NOT_STARTED",
+  "next_action": "Independent review of private candidate and reconciliation of the control-state lock. No promotion or deployment."
+}
