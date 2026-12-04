@@ -1,6 +1,6 @@
 {
   "milestone": "M05",
-  "status": "FIRST_CORE_CANDIDATE_IMPLEMENTED_NOT_RUNTIME_VALIDATED",
+  "status": "FIRST_CORE_CANDIDATE_RUNTIME_REGRESSIONS_PASSED_PARTIAL_M05",
   "owner_authorization": "Approved M04 v0.2 minimal corrective delta, 2026-12-04",
   "private_parent_commit": "16cefa8f553c9e8d91274bc6da7f62e626638d2b",
   "private_candidate_commit": "5e45747b476d7b3eac190d1aa248848bf3b8f4a8",
@@ -21,13 +21,47 @@
   },
   "protected_files_diff": "EMPTY",
   "runtime_tests": {
-    "status": "NOT_RUN",
-    "reason": "No isolated PostgreSQL server or disposable database available; no live DDL performed",
-    "scripts_prepared": 2
+    "status": "PASS_TWO_COMMITTED_SCRIPTS",
+    "assertions_enabled": true,
+    "original_scripts_hash_verified": true,
+    "tests": [
+      {
+        "name": "001_t07_regression",
+        "sha256": "35cd204bbd2e073122a872110de0ff62e28ed62181d04376f7383b7662e5322c",
+        "marker": "COMPLETED",
+        "remaining_runs": 0
+      },
+      {
+        "name": "002_recovery_regression",
+        "sha256": "229a7a81dd9e12213272fd88e38bc25befea10a3a0d03e8c60bc2243f18e71f5",
+        "marker": "COMPLETED",
+        "remaining_runs": 0
+      }
+    ],
+    "rollback_verified": true,
+    "original_integrity": {
+      "runs": 32,
+      "agents": 8,
+      "all_data_digests_match": true,
+      "original_function_definitions_match": 7
+    },
+    "synthetic_only": true,
+    "report_sha256": "08bd645bcada9007d755be2f24195bf3cf387ef360be2f163dff9ecfdf9df9fc"
   },
   "trusted_gate": "FAIL_LOCKED",
   "formal_promotion": "NOT_DONE",
   "implementation_scope": "First three-checkpoint T07 slice only; P01-P10 remain unchanged and not certified",
   "production_deployment": "NOT_STARTED",
-  "next_action": "Execute the exact private candidate and test scripts in a disposable PostgreSQL environment; complete existing M04 requirements before M05 acceptance."
+  "next_action": "Complete the remaining pre-registered P01–P10 criteria on the actual candidate, including variable-length checkpoints and full original oracle replay; no promotion until satisfied. No production agents enabled.",
+  "installation": {
+    "scope": "Owner-authorized dedicated test schema within existing database; no production deployment",
+    "schema": "h10_cleanroom_lab",
+    "migration_version": "20261204105111",
+    "installed_source_sha256": "19c446eb6e7ea7ae0311b8e79616336fd16056708f9571992d34791c1559cfe5",
+    "definition_md5": "d64f86b9794f08db764db161d5f0adba",
+    "tables": 2,
+    "functions": 1,
+    "rls_both": true,
+    "non_admin_schema_and_execute_denied": true
+  }
 }
