@@ -1,6 +1,6 @@
 {
   "milestone": "M04",
-  "status": "SPECIFICATION_REVISED_AFTER_COUNTEREXAMPLES_NOT_ACCEPTED",
+  "status": "OWNER_APPROVED_CORRECTIVE_DELTA_FORMAL_PROMOTION_NOT_DONE",
   "authority": "Owner authorized progression with independent conceptual review temporarily deferred",
   "private_parent_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
   "private_candidate_commit": "16cefa8f553c9e8d91274bc6da7f62e626638d2b",
@@ -14,7 +14,7 @@
   "trusted_gate": "FAIL_LOCKED_EXIT_1",
   "formal_promotion": "NOT_DONE",
   "implementation": "NOT_STARTED",
-  "next_action": "Freeze the minimal event and attempt-correlation interface. Owner's conditional permission to implement does not apply because additional logical counterexamples were found. No promotion or deployment.",
+  "next_action": "M05 private candidate implementation authorized; formal acceptance remains blocked.",
   "feasibility": {
     "baseline": "PASS_23_OF_23",
     "original_sql": "PASS_7_OF_7_LIVE_DIGEST_MATCH",
@@ -42,5 +42,9 @@
     "report_sha256": "4e92c6d91a234e01867716da6c665843eaddbb3e0e56c07a284ef461ac661e6d",
     "runtime_tests": "NOT_RUN",
     "interface": "PROPOSED_NOT_FROZEN"
+  },
+  "owner_authorization": {
+    "source": "Owner conversation instruction, 2026-12-04",
+    "scope": "Approved minimal corrective interventions of M04 v0.2 and continuation into M05 candidate implementation; no production release."
   }
 }
