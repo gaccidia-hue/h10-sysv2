@@ -1,20 +1,20 @@
 {
   "milestone": "M04",
-  "status": "SPECIFICATION_FEASIBILITY_CHECKED_NOT_ACCEPTED",
+  "status": "SPECIFICATION_REVISED_AFTER_COUNTEREXAMPLES_NOT_ACCEPTED",
   "authority": "Owner authorized progression with independent conceptual review temporarily deferred",
   "private_parent_commit": "6dc01a13168de93878ebf7249644cbb96a8576a8",
-  "private_candidate_commit": "f4ee4dac8ba68da4ac18dff2254e83f3a65e902f",
-  "candidate_sha256": "3afc58b5e6fbaa6c6985c11e57d66f8b2d670edc0f70421bf248c048d3664564",
-  "private_bundle_sha256": "096f94b1aba0edfcf614e0684350127b4a3ce41b96d113d677041d035d977319",
+  "private_candidate_commit": "16cefa8f553c9e8d91274bc6da7f62e626638d2b",
+  "candidate_sha256": "662954b791b2694d4da97a92c511a7a20d70b4a81adf8eca3c3bd7271ce30d45",
+  "private_bundle_sha256": "4b74308203cf52c3ef9939bf7be90921e64094886f4bbd80baa7a1e4caa30a7f",
   "fresh_checkout": "PASS",
   "baseline_integrity": "PASS_LOCAL_23_OF_23",
-  "scope_diff": "ONE_NEW_SPECIFICATION_DOCUMENT",
+  "scope_diff": "ONE_SPEC_DOCUMENT_REVISED",
   "validator_blob_sha": "685b34c7847be0defc7a4d52811f65695d33b260",
   "runtime_tests": "NOT_RUN",
   "trusted_gate": "FAIL_LOCKED_EXIT_1",
   "formal_promotion": "NOT_DONE",
   "implementation": "NOT_STARTED",
-  "next_action": "Freeze minimal interface/event discrimination and checkpoint counting; distinguish original isolated test access from production identity isolation. No promotion or deployment.",
+  "next_action": "Freeze the minimal event and attempt-correlation interface. Owner's conditional permission to implement does not apply because additional logical counterexamples were found. No promotion or deployment.",
   "feasibility": {
     "baseline": "PASS_23_OF_23",
     "original_sql": "PASS_7_OF_7_LIVE_DIGEST_MATCH",
@@ -26,5 +26,21 @@
     "original_predicate_accepts_extra_event_tag": true,
     "example_auxiliary_id_matches_original_checkpoint_prefix": true,
     "report_sha256": "23a2db5b7a86fa14c4a8366b69c585e1b010e71c978011bd70acc0efbce58ac7"
+  },
+  "logical_review": {
+    "date": "2026-12-04",
+    "new_counterexamples_found": true,
+    "original_data_unchanged": true,
+    "predicate_checks": {
+      "passed": 11,
+      "total": 11
+    },
+    "synthetic_decision_cases": {
+      "passed": 10,
+      "total": 10
+    },
+    "report_sha256": "4e92c6d91a234e01867716da6c665843eaddbb3e0e56c07a284ef461ac661e6d",
+    "runtime_tests": "NOT_RUN",
+    "interface": "PROPOSED_NOT_FROZEN"
   }
 }
