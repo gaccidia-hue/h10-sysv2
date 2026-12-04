@@ -1,19 +1,19 @@
 {
   "milestone": "M05",
-  "status": "FIRST_CORE_CANDIDATE_RUNTIME_REGRESSIONS_PASSED_PARTIAL_M05",
+  "status": "VARIABLE_CHECKPOINT_CANDIDATE_RUNTIME_PARTIAL_M05",
   "owner_authorization": "Approved M04 v0.2 minimal corrective delta, 2026-12-04",
-  "private_parent_commit": "16cefa8f553c9e8d91274bc6da7f62e626638d2b",
-  "private_candidate_commit": "5e45747b476d7b3eac190d1aa248848bf3b8f4a8",
-  "sql_sha256": "19c446eb6e7ea7ae0311b8e79616336fd16056708f9571992d34791c1559cfe5",
-  "private_bundle_sha256": "06b303a1b4ca5fff75afe8fcc73ce0e414913fcce3a0b8b7c07097a39b27f710",
-  "report_sha256": "ee69bd3201d878aa8a3eaaab121ebd81b09aebfeb6d257f2691426aa58871177",
+  "private_parent_commit": "5e45747b476d7b3eac190d1aa248848bf3b8f4a8",
+  "private_candidate_commit": "4fddfb6f878d3ccc8cac100fe528a86e72600570",
+  "sql_sha256": "1cdeb34e476a344449be7575866f79ed5f712eb5e15f2c9c4b01b18b1e033a03",
+  "private_bundle_sha256": "0eaf9d69c7461528271cd7a6c2a7a0bd35beb4db51acd87a8caef3a92eabde8d",
+  "report_sha256": "d2bde7aa3caff827397bd82ce34fd8f4882adcac6b3f0fa266cb0baa9635c95c",
   "fresh_checkout": "PASS",
   "baseline_integrity": "PASS_LOCAL_23_OF_23",
   "structure": {
     "tables": 2,
     "functions": 1,
     "new_columns": 0,
-    "original_ddl": "IDENTICAL_EXCEPT_NAMESPACE"
+    "interface_unchanged": true
   },
   "static_checks": {
     "passed": 9,
@@ -21,6 +21,85 @@
   },
   "protected_files_diff": "EMPTY",
   "runtime_tests": {
+    "status": "PASS_TWO_ORIGINAL_REGRESSION_SCRIPTS_AND_THREE_VARIABLE_CHECKPOINT_REPLAYS_PARTIAL_COVERAGE",
+    "assertions_enabled": true,
+    "original_scripts_hash_verified": true,
+    "tests": [
+      {
+        "name": "001_t07_regression",
+        "sha256": "35cd204bbd2e073122a872110de0ff62e28ed62181d04376f7383b7662e5322c",
+        "marker": "COMPLETED"
+      },
+      {
+        "name": "002_recovery_regression",
+        "sha256": "229a7a81dd9e12213272fd88e38bc25befea10a3a0d03e8c60bc2243f18e71f5",
+        "marker": "COMPLETED"
+      },
+      {
+        "name": "P03_FIVE_CP",
+        "values": [
+          19,
+          38,
+          43,
+          43,
+          43
+        ],
+        "terminal_receipt": "c948c27a-af27-41b8-be3c-b9c6e5eb3f26"
+      },
+      {
+        "name": "P04_PAUSE_RESUME",
+        "values": [
+          23,
+          46,
+          51,
+          51,
+          51
+        ],
+        "pause_receipt": "2d541979-1f65-4c29-b398-a71fe906c6d2",
+        "terminal_receipt": "5253815f-3a0a-412e-88a4-a26153681e78",
+        "scheduler_autonomy": false
+      },
+      {
+        "name": "P05_FOUR_CP_REAL_FAULT",
+        "values": [
+          29,
+          null,
+          29,
+          58
+        ],
+        "sqlstate": "42P01",
+        "altered_error_rejected": true,
+        "terminal_receipt": "00d05ca9-aaf1-4f4f-a60c-725681158834"
+      }
+    ],
+    "v01_additional_runtime_cases_passed": 9,
+    "v01_additional_cases_require_final_candidate_retest": true,
+    "rollback_verified": true,
+    "original_integrity": {
+      "runs": 32,
+      "agents": 8,
+      "all_data_digests_match": true,
+      "original_function_definitions_match": 7
+    },
+    "candidate_runs": 0,
+    "candidate_agents": 0
+  },
+  "trusted_gate": "FAIL_LOCKED",
+  "formal_promotion": "NOT_DONE",
+  "implementation_scope": "Original T07 default plus configurable checkpoint phases needed by T03/T04/T05/T06; full T06 oracle and original T01/T02 server computation still outstanding",
+  "production_deployment": "NOT_STARTED",
+  "next_action": "Complete P01/P02 original server computation, P06 full five-checkpoint original brief, remaining negative cases and final regression before M05 acceptance; P08/P09 scheduler in M07. Do not modify original baseline or production.",
+  "installation": {
+    "scope": "Existing authorized test schema only",
+    "schema": "h10_cleanroom_lab",
+    "migration_version": "20261204212527",
+    "installed_source_sha256": "1cdeb34e476a344449be7575866f79ed5f712eb5e15f2c9c4b01b18b1e033a03",
+    "live_prosrc_sha256": "12f022c6755bc0910ce28efd094b9f08fe607509ed14796e2cf8fa10b80724d5",
+    "definition_md5": "091042f795ae90b98f65f88c2781e491",
+    "tables": 2,
+    "functions": 1
+  },
+  "previous_runtime_v01": {
     "status": "PASS_TWO_COMMITTED_SCRIPTS",
     "assertions_enabled": true,
     "original_scripts_hash_verified": true,
@@ -47,21 +126,5 @@
     },
     "synthetic_only": true,
     "report_sha256": "08bd645bcada9007d755be2f24195bf3cf387ef360be2f163dff9ecfdf9df9fc"
-  },
-  "trusted_gate": "FAIL_LOCKED",
-  "formal_promotion": "NOT_DONE",
-  "implementation_scope": "First three-checkpoint T07 slice only; P01-P10 remain unchanged and not certified",
-  "production_deployment": "NOT_STARTED",
-  "next_action": "Complete the remaining pre-registered P01–P10 criteria on the actual candidate, including variable-length checkpoints and full original oracle replay; no promotion until satisfied. No production agents enabled.",
-  "installation": {
-    "scope": "Owner-authorized dedicated test schema within existing database; no production deployment",
-    "schema": "h10_cleanroom_lab",
-    "migration_version": "20261204105111",
-    "installed_source_sha256": "19c446eb6e7ea7ae0311b8e79616336fd16056708f9571992d34791c1559cfe5",
-    "definition_md5": "d64f86b9794f08db764db161d5f0adba",
-    "tables": 2,
-    "functions": 1,
-    "rls_both": true,
-    "non_admin_schema_and_execute_denied": true
   }
 }
