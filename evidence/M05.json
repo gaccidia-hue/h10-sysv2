@@ -1,12 +1,12 @@
 {
   "milestone": "M05",
-  "status": "V05_RECOVERY_CORRECTIONS_COMMITTED_RUNTIME_NOT_VALIDATED",
+  "status": "V05_INSTALLED_SOURCE_RECOVERED_TEN_RUNTIME_REGRESSIONS_PASS_FORMAL_PROMOTION_NOT_DONE",
   "owner_authorization": "Approved M04 v0.2 minimal corrective delta, 2026-12-04",
-  "private_parent_commit": "4fddfb6f878d3ccc8cac100fe528a86e72600570",
-  "private_candidate_commit": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
-  "sql_sha256": "e69b22758ac05c91de1bd675db65f4762a6c599a0a4c4b373db11d2b8fe7cc3b",
-  "private_bundle_sha256": "9d87863c28599e713b3aa0cc8e7875b67aadbb3120e39de0332aeeff431801c4",
-  "report_sha256": "3d731980aa8b7ebf8e0e0af0f8c6723c96549facd9c27e151e2c20613ecc0aec",
+  "private_parent_commit": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
+  "private_candidate_commit": "4731a6f18a306793b54793a636091324b05c550a",
+  "sql_sha256": "f935e5a2a93fe119c603a28d70520e3ce3c31a1689cbaa0b09335f3eaff9cb36",
+  "private_bundle_sha256": "65cff91d1db35067f1eb3027fd8b6b25b8339fb3b8ff1c9c94ef274647769708",
+  "report_sha256": "c69355fa920e93475dd6615b5b20b8ed6b0ded1cb8dd59dfc08cbc7399672893",
   "fresh_checkout": "PASS",
   "baseline_integrity": "PASS_LOCAL_23_OF_23",
   "structure": {
@@ -21,7 +21,7 @@
   },
   "protected_files_diff": "EMPTY",
   "runtime_tests": {
-    "status": "PASS_EIGHT_SCRIPTS_SAME_V04_CORE",
+    "status": "PASS_TEN_SCRIPTS_SAME_INSTALLED_V05_CORE",
     "assertions_enabled": true,
     "original_scripts_hash_verified": true,
     "scripts": [
@@ -64,6 +64,23 @@
         "name": "008_t05_error_contract_regression",
         "sha256": "eb0ea702bcbcbad59cba2b0c416097b4a29bfae91cc0ebf0bf7912ceb7e934ab",
         "result": "PASS_4_CP_4_NEGATIVES"
+      },
+      {
+        "name": "009_block_isolation",
+        "sha256": "a4f96d48f7bd1856a52aa08be808cb921806ebeafb1430ee2e29892fdc580a8a",
+        "result": "PASS",
+        "block_receipt": "9c29fd9a-9734-4e4e-88d0-b5928e751e09",
+        "independent_done": true,
+        "dependent_only_after_done": true,
+        "reopen_with_matching_authorization": true
+      },
+      {
+        "name": "010_absent_effect",
+        "sha256": "8efc0fe0fe8bef23d57a189461e84aaac50af0ae5aa5977a5b97e787983d17ff",
+        "result": "PASS",
+        "absence_receipt": "dfc05fd6-43d9-4c5a-94c2-d25b3af6a68b",
+        "terminal_receipt": "3c20964b-4a1f-4b6d-8596-916c1d857a1f",
+        "provider_real": false
       }
     ],
     "rollback_verified": true,
@@ -80,14 +97,13 @@
   "formal_promotion": "NOT_DONE",
   "implementation_scope": "Original seven functional cases reproduced through same candidate interface; atomic server operations for lab only, T02 two source cases mapped to two queue occurrences; normalized receipt envelope retains original computation traces. No new services.",
   "production_deployment": "NOT_STARTED",
-  "next_action": "Verify exact v0.5 candidate, run two new tests plus eight unchanged regressions in authorized lab; no production promotion.",
+  "next_action": "Use only recovered verified installed v0.5 commit 4731a6f for subsequent M06 canonical configuration, subject to protected-gate reconciliation; no production enablement. Do not reconstruct or install another draft.",
   "installation": {
-    "scope": "Existing authorized isolated test schema only",
     "schema": "h10_cleanroom_lab",
-    "migration_version": "20261204220402",
-    "installed_source_sha256": "e69b22758ac05c91de1bd675db65f4762a6c599a0a4c4b373db11d2b8fe7cc3b",
-    "live_prosrc_sha256": "2f5cf7488f80364f37055472e13e29a211612a8a020930526a10c933d664ed13",
-    "definition_md5": "fcdbc416b47e82a7bbe97b4e3dd5ea2f",
+    "migration_version": "20261207182057",
+    "installed_source_sha256": "f935e5a2a93fe119c603a28d70520e3ce3c31a1689cbaa0b09335f3eaff9cb36",
+    "live_prosrc_sha256": "b66c43fee66fa67d815e5e01ab58e1bc51f107558d9ef9b0f3b5ea971d8a96d9",
+    "definition_md5": "5b0fb6954ee03f8dd4403d563a7b050a",
     "tables": 2,
     "functions": 1,
     "rls_both": true,
@@ -221,7 +237,7 @@
     "m06": "NOT_STARTED",
     "independent_review": "NOT_RUN"
   },
-  "v05_candidate": {
+  "v05_alternate_uninstalled": {
     "parent": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
     "commit": "8347cc6042f887c47b6a093a4acde1e279dca8f8",
     "branch": "candidate/m05-recovery-v05",
@@ -238,5 +254,70 @@
     "scope": "One replacement SQL function migration, two tests and evidence; original files unchanged",
     "runtime": "NOT_RUN",
     "formal_promotion": "NOT_DONE"
+  },
+  "recovery_provenance": {
+    "source_commit": "3f29939c24381d40b87e46928ed8cc725f49cf06",
+    "verified_bundle": "H10_Cleanroom_M05_Verified_v0.5.bundle",
+    "private_library_copy": true,
+    "old_source_found": true,
+    "previous_unavailability_statement_incorrect": true,
+    "alternate_not_deployed": true,
+    "ddl_executed_this_session": false
+  },
+  "previous_runtime_v04": {
+    "status": "PASS_EIGHT_SCRIPTS_SAME_V04_CORE",
+    "assertions_enabled": true,
+    "original_scripts_hash_verified": true,
+    "scripts": [
+      {
+        "name": "001_t07_regression",
+        "sha256": "35cd204bbd2e073122a872110de0ff62e28ed62181d04376f7383b7662e5322c",
+        "result": "COMPLETED"
+      },
+      {
+        "name": "002_recovery_regression",
+        "sha256": "229a7a81dd9e12213272fd88e38bc25befea10a3a0d03e8c60bc2243f18e71f5",
+        "result": "COMPLETED"
+      },
+      {
+        "name": "003_variable_checkpoint_regression",
+        "sha256": "e6e957c1f95c0a5ac99aa8fae8b1d039416011511f427c1ec006eeac6d7b939b",
+        "result": "PASS_T03_T04_T05"
+      },
+      {
+        "name": "004_t06_regression",
+        "sha256": "b38a68bdddd84ba89ba6d7d7520d1609eca40cd98a2ad9d857b2e60eed5603c2",
+        "result": "PASS_5_CP_26_NEGATIVES"
+      },
+      {
+        "name": "005_server_atomic_regression",
+        "sha256": "877aac0bb77cf9062f87b7ad0f2a25217c6a833e58f815e02fc9d3409cbd1f8d",
+        "result": "PASS_T01_T02_ORIGINAL_TRACE_EQUALITY"
+      },
+      {
+        "name": "006_t07_negative_regression",
+        "sha256": "f41e99696ce9fd8623da802ece514425adefb3a4782805b25378a126109ea81b",
+        "result": "PASS_5_NEGATIVES_9_CP"
+      },
+      {
+        "name": "007_configuration_regression",
+        "sha256": "a099491731cea37c5d6eeb9e6518dd1b9cc8c2c4cb50a557548a79145f349095",
+        "result": "PASS_10_CHECKS"
+      },
+      {
+        "name": "008_t05_error_contract_regression",
+        "sha256": "eb0ea702bcbcbad59cba2b0c416097b4a29bfae91cc0ebf0bf7912ceb7e934ab",
+        "result": "PASS_4_CP_4_NEGATIVES"
+      }
+    ],
+    "rollback_verified": true,
+    "original_integrity": {
+      "runs": 32,
+      "agents": 8,
+      "all_data_digests_match": true,
+      "original_function_definitions_match": 7
+    },
+    "candidate_runs": 0,
+    "candidate_agents": 0
   }
 }
