@@ -1,6 +1,6 @@
 {
   "milestone": "M05",
-  "status": "ALL_SEVEN_ATLAS_FUNCTIONAL_REPLAYS_PASS_FORMAL_PROMOTION_NOT_DONE",
+  "status": "FUNCTIONAL_REPLAYS_PASS_PRE_M06_READINESS_FAIL",
   "owner_authorization": "Approved M04 v0.2 minimal corrective delta, 2026-12-04",
   "private_parent_commit": "4fddfb6f878d3ccc8cac100fe528a86e72600570",
   "private_candidate_commit": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
@@ -80,7 +80,7 @@
   "formal_promotion": "NOT_DONE",
   "implementation_scope": "Original seven functional cases reproduced through same candidate interface; atomic server operations for lab only, T02 two source cases mapped to two queue occurrences; normalized receipt envelope retains original computation traces. No new services.",
   "production_deployment": "NOT_STARTED",
-  "next_action": "Prepare M06 canonical configuration for one agent/mission and M07 isolated scheduled pilot subject to protected-gate reconciliation; no production enablement.",
+  "next_action": "Correct the two specific M04 recovery and isolation gaps within the existing core, explicitly preserve the original ordinary sequence and acceptance criteria; test corrected candidate before M06. No production changes or gate bypass.",
   "installation": {
     "scope": "Existing authorized isolated test schema only",
     "schema": "h10_cleanroom_lab",
@@ -190,5 +190,35 @@
     "production identity isolation and direct-write bypass not verified",
     "actual external effects and physical concurrency not verified",
     "production scheduling/window policies not certified"
-  ]
+  ],
+  "pre_m06_review": {
+    "date": "2026-12-07",
+    "candidate_unchanged": true,
+    "baseline_hashes": "23/23",
+    "regression_script_hashes": "8/8",
+    "original_function_hashes": "7/7",
+    "original_runs": 32,
+    "original_agents": 8,
+    "prior_replays_remain_valid": true,
+    "additional_probes": [
+      {
+        "id": "POST_CLAIM_BLOCK_ISOLATION",
+        "result": "FAIL_REQUIREMENT",
+        "actual": "Independent occurrence eligible but active blocked occurrence resumed; independent claim INVALID_SELECTION",
+        "source": "Previously agreed M04 isolation requirement; not an original T07 property"
+      },
+      {
+        "id": "CONFIRMED_ABSENT_EFFECT",
+        "result": "RECOVERY_PATH_MISSING",
+        "actual": "Synthetic absent-effect readback rejected; unresolved intent retained and duplicate intent denied",
+        "source": "Previously agreed M04 recovery requirement; no actual external mutation"
+      }
+    ],
+    "rollback_verified": true,
+    "lab_agents": 0,
+    "lab_runs": 0,
+    "report_sha256": "959e0a29aa852e23ca166287ab3efcb68b0767baa6a619bbc34578be51079119",
+    "m06": "NOT_STARTED",
+    "independent_review": "NOT_RUN"
+  }
 }
