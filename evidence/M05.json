@@ -1,6 +1,6 @@
 {
   "milestone": "M05",
-  "status": "FUNCTIONAL_REPLAYS_PASS_PRE_M06_READINESS_FAIL",
+  "status": "V05_RECOVERY_CORRECTIONS_COMMITTED_RUNTIME_NOT_VALIDATED",
   "owner_authorization": "Approved M04 v0.2 minimal corrective delta, 2026-12-04",
   "private_parent_commit": "4fddfb6f878d3ccc8cac100fe528a86e72600570",
   "private_candidate_commit": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
@@ -80,7 +80,7 @@
   "formal_promotion": "NOT_DONE",
   "implementation_scope": "Original seven functional cases reproduced through same candidate interface; atomic server operations for lab only, T02 two source cases mapped to two queue occurrences; normalized receipt envelope retains original computation traces. No new services.",
   "production_deployment": "NOT_STARTED",
-  "next_action": "Correct the two specific M04 recovery and isolation gaps within the existing core, explicitly preserve the original ordinary sequence and acceptance criteria; test corrected candidate before M06. No production changes or gate bypass.",
+  "next_action": "Verify exact v0.5 candidate, run two new tests plus eight unchanged regressions in authorized lab; no production promotion.",
   "installation": {
     "scope": "Existing authorized isolated test schema only",
     "schema": "h10_cleanroom_lab",
@@ -220,5 +220,23 @@
     "report_sha256": "959e0a29aa852e23ca166287ab3efcb68b0767baa6a619bbc34578be51079119",
     "m06": "NOT_STARTED",
     "independent_review": "NOT_RUN"
+  },
+  "v05_candidate": {
+    "parent": "10decdcdd54a7a8d05eea6491bcbdbbd5985562d",
+    "commit": "8347cc6042f887c47b6a093a4acde1e279dca8f8",
+    "branch": "candidate/m05-recovery-v05",
+    "bundle_sha256": "1c1169db75dbf19b1239118de7c032c53d38ad521b373a87014b902ab317e422",
+    "sql_sha256": "19b05f4c22a29d76b16451611498ce13646a80ea5b1ec36fbe4a283f1fbe9d82",
+    "test_sha256": [
+      "83c1ab71cba8ef02b1ee3ee1dfc2c9a5636b9e4434a518fd52be68d74d069a80",
+      "8e0e6f6a6ce867f9e4e6c912bc5596a14c828fee05e68979678a8b231976f353"
+    ],
+    "baseline": "23/23",
+    "bundle_verified": true,
+    "persistent_private_copy": true,
+    "old_drafts_found_preserved": true,
+    "scope": "One replacement SQL function migration, two tests and evidence; original files unchanged",
+    "runtime": "NOT_RUN",
+    "formal_promotion": "NOT_DONE"
   }
 }
